@@ -1,26 +1,47 @@
-## Wolf3d
-* *A wolf3d like game, made with raycasting*
+# Wolf3D
 
-## demo
-<img src="ressources/img/wolf3d_demo.gif" width="400"></img>
+A Wolfenstein 3D-like engine written from scratch in **C** with **SDL2**, using **raycasting**.
+Built at 42 School.
+
+<img src="ressources/img/wolf3d_demo.gif" width="500" alt="Wolf3D demo">
+
+## Features
+
+- Raycasting 3D engine with textured walls and floor
+- Player movement and rotation
+- Minimap and on-screen interface
+- Maps loaded from simple text files
 
 ## Built with
-C language, SDL2 library, Raycasting method
 
-## Installing
-* Git clone http://github.com/jsauron/wolf3d.git
-* Compile it with `make`
+C · SDL2 (ttf, image) · Raycasting · [libft](https://github.com/jsauron/Libft)
 
-## Make it work
-Run `./wolf3d [map]`
+## Installation
 
-## Make a map
-First line : width height</br>
-Bloc 1 : wall</br>
-Bloc 0 : void</br>
-Bloc 2 : spawn
+```sh
+git clone https://github.com/jsauron/wolf3d.git
+cd wolf3d
+brew install sdl2 sdl2_ttf sdl2_image
+make
+```
 
-## Map Exemple
+## Usage
+
+```sh
+./wolf3d maps/map1
+```
+
+## Map format
+
+The first line gives the map size (`width height`), then one value per block:
+
+| Value | Block |
+|---|---|
+| 0 | Empty |
+| 1 | Wall |
+| 2 | Player spawn |
+
+Example:
 
 ```
 4 4
@@ -30,5 +51,14 @@ Bloc 2 : spawn
 1 1 1 1
 ```
 
+## See also
+
+[Doom](https://github.com/jsauron/doom), the follow-up project with enemies, keys, doors and a map editor.
+
+## License
+
+[MIT](LICENSE)
+
 ## Author
-Jeanne Sauron
+
+[Jeanne Sauron](https://github.com/jsauron)
